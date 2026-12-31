@@ -1,4 +1,1 @@
-# Credits
-* Bad Piggies - Rovio (Placeholder intro only)
-* Kalimba - Mr. Scruff
-* The Secret Melody (Hattara's remix) (old) - MDK and HattaraGD
+Yea i consider ditching this version of the site out; it's been replaced with the StrawPage version now.
